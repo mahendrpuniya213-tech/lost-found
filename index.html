@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Lost & Found</title>
+  <link rel="stylesheet" href="pro.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- LOGIN -->
+  <div id="loginPage" class="card">
+    <h2>🔍 Lost & Found</h2>
+
+    <input type="email" id="email" placeholder="College Email">
+    <input type="password" id="password" placeholder="Password">
+
+    <button onclick="register()">Register</button>
+    <button onclick="login()">Login</button>
+
+    <p id="loginError"></p>
+  </div>
+
+  <!-- HOME -->
+  <div id="homePage" class="card hidden">
+    <h2>Dashboard</h2>
+
+    <div class="btn-group">
+      <button onclick="showForm('lost')">Lost</button>
+      <button onclick="showForm('found')">Found</button>
+    </div>
+
+    <input type="text" id="search" placeholder="Search..." onkeyup="loadItems()">
+
+    <select id="filter" onchange="loadItems()">
+      <option value="all">All</option>
+      <option value="lost">Lost</option>
+      <option value="found">Found</option>
+    </select>
+
+    <button onclick="logout()">Logout</button>
+  </div>
+
+  <!-- FORM -->
+  <div id="formPage" class="card hidden">
+    <h3 id="formTitle"></h3>
+
+    <input type="text" id="itemName" placeholder="Item Name">
+    <input type="text" id="location" placeholder="Location">
+    <input type="date" id="date">
+    <input type="text" id="phone" placeholder="Phone Number">
+    <input type="file" id="image" onchange="previewImage()">
+
+    <img id="preview" class="preview hidden">
+
+    <button onclick="submitItem()">Submit</button>
+    <button onclick="backHome()">Back</button>
+  </div>
+
+  <!-- LIST -->
+  <div id="listPage" class="list hidden">
+    <h2>Items</h2>
+    <div id="itemsList"></div>
+  </div>
+
+</div>
+
+<script src="spro.js"></script>
+</body>
+</html>

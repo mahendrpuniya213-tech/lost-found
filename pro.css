@@ -1,0 +1,201 @@
+/* FONT */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+/* GLOBAL */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(270deg, #667eea, #764ba2, #6a11cb);
+  background-size: 600% 600%;
+  animation: bgMove 10s ease infinite;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* BACKGROUND ANIMATION */
+@keyframes bgMove {
+  0% {background-position: 0% 50%;}
+  50% {background-position: 100% 50%;}
+  100% {background-position: 0% 50%;}
+}
+
+/* CONTAINER */
+.container {
+  width: 95%;
+  max-width: 420px;
+}
+
+/* GLASS CARD */
+.card {
+  background: rgba(255,255,255,0.12);
+  backdrop-filter: blur(20px);
+  border-radius: 25px;
+  padding: 25px;
+  color: white;
+  margin-bottom: 15px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+  animation: fadeIn 0.8s ease;
+}
+
+/* HEADINGS */
+.card h2, .card h3 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+/* INPUTS */
+input, select {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+  background: rgba(255,255,255,0.2);
+  color: white;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+/* INPUT FOCUS */
+input:focus {
+  background: rgba(255,255,255,0.3);
+  transform: scale(1.02);
+}
+
+/* BUTTONS */
+button {
+  width: 100%;
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  margin-top: 8px;
+  transition: 0.3s;
+  background: linear-gradient(45deg, #ff6b6b, #feca57);
+  color: white;
+}
+
+/* BUTTON HOVER */
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+}
+
+/* BUTTON GROUP */
+.btn-group {
+  display: flex;
+  gap: 10px;
+}
+
+/* SEARCH + FILTER */
+input[type="text"], select {
+  font-size: 13px;
+}
+
+/* LIST AREA */
+.list {
+  max-height: 350px;
+  overflow-y: auto;
+}
+
+/* ITEM CARD */
+.card-item {
+  background: white;
+  color: black;
+  padding: 15px;
+  border-radius: 18px;
+  margin: 12px 0;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  position: relative;
+  animation: slideUp 0.4s ease;
+  transition: 0.3s;
+}
+
+.card-item:hover {
+  transform: translateY(-5px);
+}
+
+/* BADGE */
+.badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  padding: 5px 10px;
+  border-radius: 10px;
+  font-size: 11px;
+  color: white;
+}
+
+.badge.lost { background: #ff6b6b; }
+.badge.found { background: #1dd1a1; }
+.badge.resolved { background: #576574; }
+
+/* IMAGE */
+.preview {
+  width: 100%;
+  border-radius: 12px;
+  margin-top: 10px;
+}
+
+/* ACTION BUTTONS */
+.actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.actions button {
+  flex: 1;
+  font-size: 12px;
+  padding: 8px;
+}
+
+/* RESOLVED STYLE */
+.resolved {
+  opacity: 0.6;
+  text-decoration: line-through;
+}
+
+/* EMPTY TEXT */
+.empty {
+  text-align: center;
+  color: #ddd;
+  margin-top: 20px;
+}
+
+/* ERROR */
+#loginError {
+  text-align: center;
+  margin-top: 10px;
+  color: #ffcccc;
+}
+
+/* HIDDEN */
+.hidden {
+  display: none;
+}
+
+/* ANIMATIONS */
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(15px);}
+  to {opacity: 1;}
+}
+
+@keyframes slideUp {
+  from {opacity: 0; transform: translateY(20px);}
+  to {opacity: 1;}
+}
+
+/* SCROLLBAR */
+::-webkit-scrollbar {
+  width: 5px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255,255,255,0.3);
+  border-radius: 10px;
+}
